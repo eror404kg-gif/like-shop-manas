@@ -1,0 +1,36 @@
+[
+  {
+    "found": true,
+    "code": "3017620422003",
+    "name": "Nutella",
+    "brands": "Ferrero, Nutella",
+    "category": "Desserts",
+    "ingredients": "sugar, palm oil",
+    "nutriscore": "E",
+    "countries": "Belgium, France, Germany, Luxembourg",
+    "quantity": "400 g e",
+    "kcal": "539.0 ккал",
+    "proteins": "6.3 г",
+    "fat": "30.9 г",
+    "carbs": "57.5 г",
+    "favorite": true,
+    "scanned_at": "03.12 12:08"
+  },
+  {
+    "found": true,
+    "code": "5449000000996",
+    "name": "Coca Cola",
+    "brands": "COCA-COLA SERVICES SA/NV",
+    "category": "en:Caffeinated colas",
+    "ingredients": "очищенная вода, сахар, краситель сахарный колер IV, регулятор кислотности ортофосфорная кислота, натуральные ароматизаторы, кофеин",
+    "nutriscore": "E",
+    "countries": "Albania, Austria, Bélgica, Bulgaria, Canadá, República Checa, Francia, Georgia, Alemania, Ghana, Grecia, Islandia, India, Italia, Letonia, Lituania, México, Marruecos, Países Bajos, Polonia, Rumania, Senegal, España, Suiza, Turquía, Ucrania, Emiratos Árabes Unidos, Reino Unido, Estados Unidos",
+    "quantity": "330 ml",
+    "kcal": "44.0 ккал",
+    "proteins": "0.0 г",
+    "fat": "0.0 г",
+    "carbs": "10.9 г",
+    "favorite": false,
+    "scanned_at": "03.12 12:06"
+  }
+]
